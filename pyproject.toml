@@ -1,0 +1,18 @@
+[project]
+name = "frissie"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=6.0.3",
+    "django-plotly-dash>=2.5.0",
+    "numpy>=2.4.3",
+    "openpyxl>=3.1.5",
+    "pandas>=3.0.1",
+    "penwings>=0.2.4",
+    "psycopg>=3.3.3",
+    "python-dotenv>=1.2.2",
+    "waitress>=3.0.2",
+    "whitenoise>=6.12.0",
+]
