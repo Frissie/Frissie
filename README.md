@@ -17,22 +17,22 @@ I work across the full data lifecycle — from exploratory data analysis and dat
 
 ## Technical Skills
 - Programming & Data
-- Python (pandas, NumPy, scikit-learn)
-- Data preprocessing & feature engineering
-- Exploratory Data Analysis (EDA)
+  - Python (pandas, NumPy, scikit-learn)
+  - Data preprocessing & feature engineering
+  - Exploratory Data Analysis (EDA)
 - Machine Learning
-- Tree-based models: XGBoost, Random Forest
-- Linear models: Linear Regression, Ridge, Lasso
-- Neural networks: Keras / TensorFlow
-- Currently learning: PyTorch
+  - Tree-based models: XGBoost, Random Forest
+  - Linear models: Linear Regression, Ridge, Lasso
+  - Neural networks: Keras / TensorFlow
+  - Currently learning: PyTorch
 - Data Visualization
-- Matplotlib
-- Seaborn
-- Power BI
+  - Matplotlib
+  - Seaborn
+  - Power BI
 - Databases
-- SQL Server
-- PostgreSQL
-- SQLite
+  - SQL Server
+  - PostgreSQL
+  - SQLite
 
 ## Projects & Competitions
 ### Kaggle Competitions
